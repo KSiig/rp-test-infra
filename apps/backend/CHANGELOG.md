@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.0](https://github.com/KSiig/rp-test-infra/compare/backend-v1.2.0...backend-v1.3.0) (2026-12-17)
+
+
+### Features
+
+* **backend:** retention periods per workspace (KSiig/rp-test-backend@5cb460f) ([1c026a4](https://github.com/KSiig/rp-test-infra/commit/1c026a40c99c9ee57662702e289dde93c79fb69b))
+
+
+### Bug Fixes
+
+* **backend:** export keeps the selected date range (KSiig/rp-test-backend@7dce174) ([1c026a4](https://github.com/KSiig/rp-test-infra/commit/1c026a40c99c9ee57662702e289dde93c79fb69b))
+
 ## [1.2.0](https://github.com/KSiig/rp-test-infra/compare/backend-v1.1.0...backend-v1.2.0) (2026-12-17)
 
 
