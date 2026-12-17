@@ -13,7 +13,7 @@ spec:
         app: frontend
       annotations:
         # Stands in for the image tag: the app repo's deploy workflow writes its commit here.
-        app-version: "fa1b82b"
+        app-version: "6ea3543"
     spec:
       containers:
         - name: frontend
