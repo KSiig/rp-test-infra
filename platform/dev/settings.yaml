@@ -4,4 +4,4 @@ metadata:
   name: platform-settings
   namespace: dev
 data:
-  setting: "1"
+  setting: "2"

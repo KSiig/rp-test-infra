@@ -4,4 +4,4 @@ metadata:
   name: platform-settings
   namespace: prod
 data:
-  setting: "1"
+  setting: "2"
