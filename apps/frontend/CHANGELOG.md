@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/KSiig/rp-test-infra/compare/frontend-v1.1.0...frontend-v1.2.0) (2026-12-17)
+
+
+### Features
+
+* **frontend:** workspace switcher in the header (KSiig/rp-test-frontend@8feeeb1) ([514ed04](https://github.com/KSiig/rp-test-infra/commit/514ed0448dec741b25f301925e2b734de999c80e))
+
 ## [1.1.0](https://github.com/KSiig/rp-test-infra/compare/frontend-v1.0.0...frontend-v1.1.0) (2026-12-17)
 
 
