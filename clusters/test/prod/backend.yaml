@@ -8,7 +8,7 @@ spec:
   interval: 30s
   url: https://github.com/KSiig/rp-test-infra
   ref:
-    tag: backend-v1.1.0 # x-release-please-version
+    tag: backend-v1.2.0 # x-release-please-version
 ---
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization

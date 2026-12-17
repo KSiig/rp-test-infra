@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/KSiig/rp-test-infra/compare/backend-v1.1.0...backend-v1.2.0) (2026-12-17)
+
+
+### Features
+
+* **backend:** export in CSV (KSiig/rp-test-backend@1b8a377) ([7c4d924](https://github.com/KSiig/rp-test-infra/commit/7c4d92473552b7a5a86cb4a3f3c1b0fd337361fe))
+
 ## [1.1.0](https://github.com/KSiig/rp-test-infra/compare/backend-v1.0.0...backend-v1.1.0) (2026-12-17)
 
 
