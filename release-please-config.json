@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "simple",
+  "separate-pull-requests": true,
+  "packages": {
+    "apps/backend": {
+      "component": "backend",
+      "extra-files": [{ "type": "generic", "path": "/clusters/test/prod/backend.yaml" }]
+    },
+    "apps/frontend": {
+      "component": "frontend",
+      "extra-files": [{ "type": "generic", "path": "/clusters/test/prod/frontend.yaml" }]
+    },
+    "platform": {
+      "component": "platform",
+      "extra-files": [{ "type": "generic", "path": "/clusters/test/prod/platform.yaml" }]
+    },
+    "terraform": {
+      "component": "terraform"
+    }
+  }
+}

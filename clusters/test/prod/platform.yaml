@@ -1,0 +1,26 @@
+# The prod pointer for platform. release-please rewrites the tag in the release PR.
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: platform-prod
+  namespace: flux-system
+spec:
+  interval: 30s
+  url: https://github.com/KSiig/rp-test-infra
+  ref:
+    tag: platform-v0.0.0 # x-release-please-version
+---
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
+  name: platform-prod
+  namespace: flux-system
+spec:
+  interval: 1m
+  path: ./platform/prod
+  prune: true
+  wait: true
+  timeout: 2m
+  sourceRef:
+    kind: GitRepository
+    name: platform-prod

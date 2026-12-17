@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: frontend
+  template:
+    metadata:
+      labels:
+        app: frontend
+      annotations:
+        # Stands in for the image tag: the app repo's deploy workflow writes its commit here.
+        app-version: "none"
+    spec:
+      containers:
+        - name: frontend
+          image: registry.k8s.io/pause:3.10

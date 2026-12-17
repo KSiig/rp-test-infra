@@ -1,0 +1,38 @@
+name: Release Please
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: release-please
+  cancel-in-progress: false
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    outputs:
+      paths_released: ${{ steps.release.outputs.paths_released }}
+      terraform_released: ${{ steps.release.outputs['terraform--release_created'] }}
+      terraform_tag: ${{ steps.release.outputs['terraform--tag_name'] }}
+    steps:
+      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        id: release
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - run: echo "paths_released=${{ steps.release.outputs.paths_released }}"
+
+  # Stand-in for the prod Terraform plan and its approval. It prints the tag and does nothing else.
+  terraform-prod:
+    needs: release-please
+    if: needs.release-please.outputs.terraform_released == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Terraform release ${{ needs.release-please.outputs.terraform_tag }} would start the prod plan here."
