@@ -5,3 +5,4 @@ metadata:
   namespace: prod
 data:
   setting: "2"
+  gateway-rate-limit: "100"
