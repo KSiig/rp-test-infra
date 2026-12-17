@@ -5,3 +5,6 @@ locals {
 locals {
   node_pools = 3
 }
+locals {
+  backup_days = 14
+}
