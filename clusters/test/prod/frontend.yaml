@@ -21,6 +21,9 @@ spec:
   prune: true
   wait: true
   timeout: 2m
+  # The frontend waits for the backend to be ready in prod.
+  dependsOn:
+    - name: backend-prod
   sourceRef:
     kind: GitRepository
     name: frontend-prod
