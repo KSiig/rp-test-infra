@@ -6,3 +6,4 @@ metadata:
 data:
   setting: "2"
   gateway-rate-limit: "100"
+  worker-memory: "2Gi"
