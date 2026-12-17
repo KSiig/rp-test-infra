@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/KSiig/rp-test-infra/compare/frontend-v1.0.0...frontend-v1.1.0) (2026-12-17)
+
+
+### Features
+
+* **frontend:** benchmark page (KSiig/rp-test-frontend@6ea3543) ([be0b3d6](https://github.com/KSiig/rp-test-infra/commit/be0b3d6f41790f28e295eebb9c09c7127301480e))
+
 ## 1.0.0 (2026-12-17)
 
 
