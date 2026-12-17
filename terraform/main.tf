@@ -2,3 +2,6 @@
 locals {
   setting = 2
 }
+locals {
+  node_pools = 3
+}
