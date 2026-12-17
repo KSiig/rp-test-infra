@@ -4,6 +4,8 @@ metadata:
   name: backend
 spec:
   replicas: 1
+  # Makes a backend rollout take a minute, so the order of rollouts can be seen.
+  minReadySeconds: 60
   selector:
     matchLabels:
       app: backend
