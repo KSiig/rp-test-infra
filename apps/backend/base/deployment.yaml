@@ -15,7 +15,7 @@ spec:
         app: backend
       annotations:
         # Stands in for the image tag: the app repo's deploy workflow writes its commit here.
-        app-version: "1b8a377"
+        app-version: "7dce174"
     spec:
       containers:
         - name: backend
